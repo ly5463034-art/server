@@ -111,12 +111,12 @@ Open settings.json and fill in these fields:
 
 ```json
 "bot-account": {
-  "username": "YourBotUsername"
+  "username": "AFKBOT"
 }
 
 "server": {
-  "ip": "your.server.ip",
-  "port": 25565
+  "ip": "server_mcpvp.aternos.me",
+  "port": 45680
 }
 
 "utils": {
@@ -131,7 +131,7 @@ Add your Minecraft username to the tp whitelist so only you can move the bot:
 
 ```json
 "chat": {
-  "tpWhitelist": ["YourMinecraftUsername"]
+  "tpWhitelist": ["AFKBOT"]
 }
 ```
 
